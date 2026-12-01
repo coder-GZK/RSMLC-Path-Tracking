@@ -1,9 +1,7 @@
-# RSMLC Path-Tracking Simulations
+# Robustness-Enhanced Sliding-Mode Learning Control (RSMLC) for Path Tracking of Autonomous Vehicles Under Uncertain Road Conditions
 
-MATLAB code to reproduce the three simulations in Section 5 of
-**Robustness-Enhanced Sliding-Mode Learning Control for Path Tracking of
-Autonomous Vehicles Under Uncertain Road Conditions**, by Zhikang Ge,
-Hong Du, Chen Peng, Haiming Gao, Zhuo Wang, and Zhihong Man.
+MATLAB code to reproduce the three simulations in Section 5 of the paper by
+Zhikang Ge, Hong Du, Chen Peng, Haiming Gao, Zhuo Wang, and Zhihong Man.
 
 ## Quick start
 
